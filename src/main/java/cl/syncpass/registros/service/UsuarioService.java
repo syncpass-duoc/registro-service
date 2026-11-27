@@ -26,7 +26,7 @@ public class UsuarioService {
 
         String nombre = nombreUsuario.trim().toLowerCase(Locale.ROOT);
 
-        if (usuarioRepo.existsByNombreUsuario(nombreUsuario)) {
+        if (usuarioRepo.existsByNombreUsuario(nombre)) {
             throw new IllegalArgumentException("El nombre de usuario ya existe");
         }
 
