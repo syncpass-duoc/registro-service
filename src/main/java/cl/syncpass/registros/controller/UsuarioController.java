@@ -25,14 +25,14 @@ public class UsuarioController {
 
     @PostMapping("/registro")
     public ResponseEntity<UsuarioResponse> registrar(@Valid @RequestBody UsuarioRequest request) {
-        Usuario usuario = usuarioServ.registrar(request.nombreUsuario(), request.contrasena());
+        Usuario usuario = usuarioServ.registrar(request.nombreUsuario(), request.contrasena(), request.rol());
 
         return ResponseEntity.status(HttpStatus.CREATED).body(usuarioMap.toResponse(usuario));
     }
 
     @PostMapping("/login")
     public UsuarioResponse iniciarSesion(@Valid @RequestBody UsuarioRequest request) {
-        Usuario usuario = usuarioServ.iniciarSesion(request.nombreUsuario(), request.contrasena());
+        Usuario usuario = usuarioServ.iniciarSesion(request.nombreUsuario(), request.contrasena(), request.rol());
 
         return usuarioMap.toResponse(usuario);
     }

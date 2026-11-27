@@ -1,8 +1,11 @@
 /home/cyclops/workspace/app-movil/registro-service/src/main/java/cl/syncpass/registros/RegistrosApplication.java
 /home/cyclops/workspace/app-movil/registro-service/src/main/java/cl/syncpass/registros/config/PasswordConfig.java
+/home/cyclops/workspace/app-movil/registro-service/src/main/java/cl/syncpass/registros/config/SecurityConfig.java
 /home/cyclops/workspace/app-movil/registro-service/src/main/java/cl/syncpass/registros/controller/UsuarioController.java
 /home/cyclops/workspace/app-movil/registro-service/src/main/java/cl/syncpass/registros/dto/UsuarioRequest.java
 /home/cyclops/workspace/app-movil/registro-service/src/main/java/cl/syncpass/registros/dto/UsuarioResponse.java
+/home/cyclops/workspace/app-movil/registro-service/src/main/java/cl/syncpass/registros/exception/GlobalExceptionHandler.java
+/home/cyclops/workspace/app-movil/registro-service/src/main/java/cl/syncpass/registros/exception/UsuarioExistente.java
 /home/cyclops/workspace/app-movil/registro-service/src/main/java/cl/syncpass/registros/mapper/UsuarioMapper.java
 /home/cyclops/workspace/app-movil/registro-service/src/main/java/cl/syncpass/registros/model/Usuario.java
 /home/cyclops/workspace/app-movil/registro-service/src/main/java/cl/syncpass/registros/repository/UsuarioRepository.java
